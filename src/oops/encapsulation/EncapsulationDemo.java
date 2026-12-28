@@ -26,19 +26,6 @@ class BankAccount {
     }
 }
 
-public class EncapsulationDemo {
-    public static void main(String[] args) {
-        BankAccount account = new BankAccount();
-        account.deposit(3000);
-        account.withdraw(300);
-        System.out.println(account.getBalance());
-
-        Student s1 = new Student();
-        s1.setMarks(80);
-        System.out.println(s1.getMarks());
-    }
-}
-
 class Student {
     private int marks;
 
@@ -52,5 +39,18 @@ class Student {
 
     public int getMarks() {
         return marks;
+    }
+}
+
+public class EncapsulationDemo {
+    public static void main(String[] args) {
+        BankAccount account = new BankAccount();
+        account.deposit(3000);
+        account.withdraw(300);
+        System.out.println(account.getBalance());
+
+        Student s1 = new Student();
+        s1.setMarks(80);
+        System.out.println(s1.getMarks());
     }
 }
