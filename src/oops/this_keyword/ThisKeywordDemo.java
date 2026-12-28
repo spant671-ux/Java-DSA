@@ -1,6 +1,6 @@
 package oops.this_keyword;
 
-// Main.java — The `this` Keyword in Java
+// ThisKeywordDemo.java — The `this` Keyword in Java
 //
 // What is `this`?
 //   - `this` is a reference variable pointing to the CURRENT object whose
@@ -17,8 +17,8 @@ package oops.this_keyword;
 //   - `this` is a reserved keyword in Java, so it cannot be used as a package,
 //     class, method, or variable name (hence package `oops.this_keyword`).
 
-public class Main {
-    static void main() {
+public class ThisKeywordDemo {
+    public static void main(String[] args) {
         // Two separate Student objects on the Heap — each has its own `name` field
         Student s1 = new Student("Sans");
         Student s2 = new Student("Prince");

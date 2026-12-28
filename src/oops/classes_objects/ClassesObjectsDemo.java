@@ -1,7 +1,7 @@
 package oops.classes_objects;
 
-public class Demo {
-    public static void main(String[] args){
+public class ClassesObjectsDemo {
+    public static void main(String[] args) {
 
         Car car1 = new Car();
         Car car2 = new Car();
@@ -18,14 +18,14 @@ public class Demo {
         car1.drive();
         car2.drive();
         car3.drive();
-
     }
 }
-class Car{
+
+class Car {
     String brand;
     String color;
 
-    void drive(){
+    void drive() {
         System.out.println("Driving the car");
     }
 }

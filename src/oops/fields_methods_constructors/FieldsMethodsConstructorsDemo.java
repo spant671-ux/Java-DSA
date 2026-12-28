@@ -1,6 +1,6 @@
 package oops.fields_methods_constructors;
 
-// Main.java — OOP: Fields, Methods, Constructors & `this` Keyword in Java
+// FieldsMethodsConstructorsDemo.java — OOP: Fields, Methods, Constructors & `this` Keyword in Java
 //
 // Core Concepts Demonstrated:
 //   - Fields (Attributes / Instance Variables):
@@ -23,12 +23,10 @@ package oops.fields_methods_constructors;
 //   3. Constructor execution: `super()` -> inline field initializers -> constructor body.
 //   4. Reference returned: Heap address ticket is returned and stored in `s1` on the Stack.
 
-public class Main {
-    static void main() {
+public class FieldsMethodsConstructorsDemo {
+    public static void main(String[] args) {
         // Allocates a Student object on the Heap, runs constructor, stores reference in `s1` (Stack)
         Student s1 = new Student("Sans", 22);
-//        s1.name = "Sans";
-//        s1.age = 22;
 
         // Accessing instance and final fields via the object reference `s1`
         System.out.println(s1.name); // "Sans"

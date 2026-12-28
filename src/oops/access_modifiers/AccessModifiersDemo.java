@@ -3,7 +3,7 @@ package oops.access_modifiers;
 import oops.access_modifiers_other.Child;
 import oops.access_modifiers_other.OtherClass;
 
-// Main.java — Access Modifiers in Java
+// AccessModifiersDemo.java — Access Modifiers in Java
 //
 // Access modifiers control where a class, field, constructor, or method
 // can be accessed from:
@@ -20,7 +20,7 @@ import oops.access_modifiers_other.OtherClass;
 //   protected  |    YES     |     YES      |         YES          |     NO
 //   public     |    YES     |     YES      |         YES          |    YES
 
-public class Main {
+public class AccessModifiersDemo {
     public static void main(String[] args) {
         Person p = new Person();
 
