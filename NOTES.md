@@ -814,6 +814,38 @@ A positive integer that equals the sum of its positive proper divisors (excludin
 
 ---
 
+## 13. OOP: Fields, Methods, Constructors & `this`
+
+Object-Oriented Programming models real-world entities as **classes** (blueprints) and **objects** (instances).
+
+### 1. Fields (Attributes / Variables inside a Class)
+| Type | Keyword | Memory / Ownership | Notes |
+|---|---|---|---|
+| **Instance Field** | *(none)* | **Heap** (inside each object) | Each object has its own copy |
+| **Static Field** | `static` | **Method Area / Metaspace** | Shared across all objects of the class |
+| **Final Field** | `final` | Same as instance/static | Cannot be reassigned once initialized |
+
+### 2. Constructors
+- Special block used to initialize an object when created with `new`.
+- Has the **exact same name** as the class and **no return type**.
+- Java provides a default no-arg constructor only if you don't define any constructor yourself.
+
+### 3. The `this` Keyword
+- Holds a reference to the **current object** whose constructor or method is executing.
+- Used to resolve **shadowing** when parameter names match field names (e.g., `this.name = name`).
+
+### 4. Methods (Behaviors)
+- Functions defined inside a class that operate on an object's state (e.g., `study()`).
+- Instance methods require an object; `static` methods belong to the class and can be called without an object.
+
+### 5. What Happens When `new` Runs?
+1. **Class loading** *(first time only)* — JVM loads class metadata into the **Method Area (Metaspace)**.
+2. **Memory allocation & defaults** — JVM allocates the object on the **Heap** and sets fields to default values (`0`, `false`, `'\u0000'`, `null`).
+3. **Constructor execution** — `super()` runs first, then inline field initializers/instance blocks, then the constructor body.
+4. **Reference returned** — The reference (address ticket) to the Heap object is returned and stored in the reference variable on the **Stack**.
+
+---
+
 ## 🧠 Key Concepts Quick Reference
 
 | Concept | Example | Notes |
